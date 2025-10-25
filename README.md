@@ -1,5 +1,4 @@
-# Hello!
-## I am Xanadu, Christian, aspiring Catholic, gamer, and programmer
+## Hello! I am Xanadu, Christian, aspiring Catholic, gamer, and programmer
 
 I make random stupid projects when I feel like it.
 You can find more links about me on linktree, (which can be found here: https://linktr.ee/xanadu80000) like my academia.edu account
