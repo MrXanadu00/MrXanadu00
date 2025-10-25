@@ -2,7 +2,7 @@
 ## I am Xanadu, Christian, aspiring Catholic, gamer, and programmer
 
 I make random stupid projects when I feel like it.
-You can find more links about me on linktree, like my academia.edu account
+You can find more links about me on (linktree)[https://linktr.ee/xanadu80000], like my academia.edu account
 where i post my philosophy notes, i am an inquiring thomist.
 
 **Generally a stupid and ignorant person of a lot of things.**
